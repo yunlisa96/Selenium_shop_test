@@ -1,0 +1,21 @@
+# 환경 / 비밀값
+.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 테스트 실행 결과 (재생성 가능)
+report.html
+allure-results/
+
+# 비주얼 회귀 — baseline만 커밋, actual/diff는 제외
+tests/screenshots/actual/
+tests/screenshots/diff/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
